@@ -1,0 +1,66 @@
+{
+  "Cardiology": {
+    "description": "Heart, chest pain, blood pressure, palpitations, and ECG/echo follow-ups.",
+    "keywords": ["chest pain", "heart", "bp", "blood pressure", "hypertension", "palpitations", "ecg", "cholesterol", "breathless", "dil", "seene mein dard", "dhadkan"]
+  },
+  "Neurology": {
+    "description": "Migraines, seizures, numbness, stroke follow-up, and nerve disorders.",
+    "keywords": ["headache", "migraine", "seizure", "fits", "vertigo", "chakkar", "numbness", "paralysis", "tremor", "stroke", "sar dard", "mirgi"]
+  },
+  "Endocrinology": {
+    "description": "Diabetes, thyroid, PCOS, hormonal imbalances, and HbA1c management.",
+    "keywords": ["diabetes", "sugar", "thyroid", "hba1c", "insulin", "tsh", "pcos", "hormone", "madhumeh", "weight gain", "fatigue"]
+  },
+  "Nephrology": {
+    "description": "Kidney health, creatinine, dialysis guidance, and proteinuria.",
+    "keywords": ["kidney", "creatinine", "urea", "dialysis", "renal", "swelling feet", "gurda", "gurde", "egfr", "protein urine"]
+  },
+  "Gastroenterology": {
+    "description": "Acidity, liver, fatty liver, jaundice, IBS, and digestive care.",
+    "keywords": ["stomach", "acidity", "gas", "liver", "jaundice", "piliya", "ulcer", "pet dard", "constipation", "diarrhea", "vomiting", "sgpt"]
+  },
+  "Pulmonology": {
+    "description": "Asthma, COPD, chronic cough, tuberculosis follow-up, and breathing issues.",
+    "keywords": ["cough", "asthma", "breathing", "khansi", "saans", "lungs", "copd", "tb", "phephde", "wheezing", "spo2"]
+  },
+  "Orthopedics": {
+    "description": "Joint pain, arthritis, spine/back pain, fractures, and sports injuries.",
+    "keywords": ["joint", "knee", "back pain", "fracture", "arthritis", "haddi", "kamar dard", "ghutne", "bone", "sprain", "spine"]
+  },
+  "Oncology": {
+    "description": "Second opinions, biopsy report review, and oncology treatment follow-up.",
+    "keywords": ["cancer", "tumor", "biopsy", "chemo", "chemotherapy", "lump", "gath", "oncology", "radiation", "pet scan"]
+  },
+  "Dermatology": {
+    "description": "Skin rashes, eczema, fungal infections, acne, and hair fall.",
+    "keywords": ["skin", "rash", "itching", "khujli", "acne", "pimple", "eczema", "psoriasis", "hair fall", "chamdi", "daag", "fungal"]
+  },
+  "Pediatrics": {
+    "description": "Childhood fevers, growth tracking, vaccinations, and pediatric nutrition.",
+    "keywords": ["child", "baby", "infant", "bacha", "vaccination", "teeka", "pediatric", "newborn", "kids fever", "growth"]
+  },
+  "Gynecology": {
+    "description": "Prenatal care, irregular periods, PCOS, and women's reproductive health.",
+    "keywords": ["pregnancy", "periods", "menstrual", "pcod", "gynec", "mahavari", "garbh", "ultrasound", "pelvic", "vaginal"]
+  },
+  "ENT": {
+    "description": "Ear pain, sinusitis, tonsils, throat infection, and hearing issues.",
+    "keywords": ["ear", "nose", "throat", "kaan", "gala", "naak", "sinus", "tonsil", "hearing", "tinnitus", "sore throat"]
+  },
+  "Ophthalmology": {
+    "description": "Vision blur, cataract review, glaucoma, and eye redness.",
+    "keywords": ["eye", "vision", "aankh", "cataract", "motiyabind", "glaucoma", "blurred", "red eye", "retina", "chashma"]
+  },
+  "Psychiatry": {
+    "description": "Anxiety, depression, sleep disorders, stress, and behavioral care.",
+    "keywords": ["anxiety", "depression", "sleep", "insomnia", "neend", "stress", "tension", "panic", "mood", "mental"]
+  },
+  "Urology": {
+    "description": "Kidney stones, urinary tract infections, prostate, and bladder health.",
+    "keywords": ["urine", "uti", "stone", "pathri", "prostate", "peshab", "burning urination", "bladder", "kidney stone"]
+  },
+  "General Medicine": {
+    "description": "Fever, infections, preventive checkups, fatigue, and initial medical guidance.",
+    "keywords": ["fever", "bukhar", "weakness", "kamzori", "cold", "flu", "infection", "viral", "checkup", "body ache"]
+  }
+}
