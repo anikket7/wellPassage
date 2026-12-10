@@ -1,0 +1,32 @@
+{
+  "name": "sehatsetu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WellPassage - AI-Powered Remote Healthcare Platform for Specialist Access and Intelligent Medical Record Summarization",
+  "scripts": {
+    "dev": "concurrently -n server,client -c cyan,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint",
+    "format": "prettier --write \"server/src/**/*.{js,json}\" \"client/src/**/*.{js,jsx,css,json}\"",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "test:e2e": "npx playwright test",
+    "prepare": "husky || true"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "concurrently": "^9.1.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.2.11",
+    "prettier": "^3.4.2"
+  },
+  "lint-staged": {
+    "server/src/**/*.js": [
+      "prettier --write"
+    ],
+    "client/src/**/*.{js,jsx,css}": [
+      "prettier --write"
+    ]
+  }
+}
