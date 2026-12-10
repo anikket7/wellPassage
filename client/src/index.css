@@ -1,0 +1,227 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f5f7;
+  --color-surface-elevated: #ffffff;
+  --color-ink: #1d1d1f;
+  --color-ink-muted: #58585d;
+  --color-placeholder: #5c5c62;
+  --color-border: #d2d2d7;
+  --color-border-strong: #b0b0b8;
+  --color-accent: #0f6a62;
+  --color-signal: #9a4d12;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --font-display: 'Bitter', 'Noto Serif Devanagari', 'Noto Serif Gurmukhi', 'Nirmala UI', serif;
+  --font-body:
+    'IBM Plex Sans', 'Noto Sans Devanagari', 'Noto Sans Gurmukhi', 'Nirmala UI', 'Raavi', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --radius-control: 0.5rem;
+  --radius-card: 1rem;
+  --radius-modal: 1.25rem;
+  accent-color: #0f6a62;
+}
+
+html.dark {
+  color-scheme: dark;
+  --color-surface: #000000;
+  --color-surface-muted: #161617;
+  --color-surface-elevated: #1d1d1f;
+  --color-ink: #f5f5f7;
+  --color-ink-muted: #a1a1a6;
+  --color-placeholder: #98989d;
+  --color-border: #2c2c2e;
+  --color-border-strong: #3a3a3c;
+  --color-accent: #34b8ab;
+  --color-signal: #e08a47;
+  accent-color: #34b8ab;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+  scroll-padding-top: calc(3.5rem + env(safe-area-inset-top, 0px));
+  scroll-padding-bottom: calc(4.25rem + env(safe-area-inset-bottom, 0px));
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: 1.55;
+  caret-color: var(--color-accent);
+  overscroll-behavior: none;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+
+:where(a, code) {
+  overflow-wrap: anywhere;
+}
+
+:where(button, a, [role='button'], input, select, textarea) {
+  touch-action: manipulation;
+}
+
+:where(button, [role='button'], .tappable) {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+@layer utilities {
+  @media (pointer: coarse) {
+    :where(input, textarea, select) {
+      font-size: 1rem;
+    }
+
+    :where(button:not(.compact-target), [role='button']:not(.compact-target), nav a, select) {
+      min-block-size: 44px;
+    }
+  }
+}
+
+::selection {
+  background-color: rgba(15, 106, 98, 0.18);
+  color: var(--color-ink);
+}
+
+html.dark ::selection {
+  background-color: rgba(52, 184, 171, 0.28);
+  color: var(--color-ink);
+}
+
+::placeholder {
+  color: var(--color-placeholder);
+  opacity: 1;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+a {
+  text-underline-offset: 0.22em;
+}
+
+@keyframes ss-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ss-dialog-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes ss-drawer-in {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ss-enter {
+    animation: ss-enter 260ms var(--ease-out) both;
+  }
+
+  .ss-dialog-panel {
+    animation: ss-dialog-in 200ms var(--ease-out) both;
+  }
+
+  .ss-drawer-panel {
+    animation: ss-drawer-in 240ms var(--ease-drawer) both;
+  }
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--color-accent);
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  border-radius: 0 0 var(--radius-control) 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* Spatial entry keyframes are opted into under prefers-reduced-motion: no-preference above. */
+
+.low-bandwidth *,
+.low-bandwidth *::before,
+.low-bandwidth *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}
+
+.large-text {
+  font-size: 112.5%;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #141918 !important;
+  }
+}

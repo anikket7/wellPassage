@@ -1,0 +1,84 @@
+{
+  "app": {
+    "tagline": "Medical Record Vault & Specialist Consultations",
+    "aiDisclaimer": "AI-assisted summary. Verify against source documents."
+  },
+  "nav": {
+    "home": "Home",
+    "specialists": "Specialists",
+    "howItWorks": "How It Works",
+    "pricing": "Fees & Policy",
+    "faq": "FAQ",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Log In",
+    "register": "Create Account",
+    "dashboard": "Dashboard",
+    "logout": "Log Out",
+    "findDoctors": "Find Doctors",
+    "records": "Records",
+    "timeline": "Timeline",
+    "appointments": "Appointments",
+    "prescriptions": "Prescriptions",
+    "consents": "Consents",
+    "profile": "Profile & Vitals"
+  },
+  "home": {
+    "badge": "Medical Vault & Teleconsultation",
+    "heroTitle": "Specialist consultations backed by organized medical history.",
+    "heroSubtitle": "Store prescriptions and lab reports in one vault, and share selected files before a remote specialist visit.",
+    "ctaPrimary": "Consult a specialist",
+    "ctaSecondary": "How it works",
+    "statsDoctors": "Verified Specialists",
+    "statsSpecialties": "Specializations",
+    "statsConsults": "Consultations",
+    "howTitle": "How WellPassage works"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to access your records, consultations, and briefs.",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Join as a patient or verified specialist.",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Full name",
+    "phone": "Phone number (optional)",
+    "rolePatient": "I am a Patient",
+    "roleDoctor": "I am a Specialist Doctor",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "verifyPrompt": "Please verify your email address to unlock uploads and booking.",
+    "resendVerification": "Resend verification email"
+  },
+  "patient": {
+    "hello": "Hello",
+    "dashboardSubtitle": "Manage your medical records, vitals, consents, and specialist consultations.",
+    "uploadRecords": "Upload Records",
+    "findSpecialist": "Find Specialist",
+    "medicalRecords": "Medical Records",
+    "upcomingAppointments": "Upcoming Appointments",
+    "activeConsents": "Active Consents",
+    "recentRecords": "Recent Medical Records",
+    "nextAppointment": "Next Appointment",
+    "vitalsSnapshot": "Vitals Snapshot",
+    "noRecords": "No medical records yet",
+    "bookConsultation": "Book a Consultation",
+    "voiceHint": "Speak symptoms or search query",
+    "largeText": "Larger text",
+    "lowBandwidth": "Low-bandwidth mode"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email address",
+    "passwordMin": "Password must be at least 8 characters"
+  },
+  "common": {
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "loading": "Loading...",
+    "back": "Back",
+    "confirm": "Confirm"
+  }
+}

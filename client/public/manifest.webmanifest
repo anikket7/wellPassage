@@ -1,0 +1,17 @@
+{
+  "name": "WellPassage — Specialist Healthcare & Medical Records",
+  "short_name": "WellPassage",
+  "description": "Remote specialist consultations and AI-assisted medical record summaries for Tier-2 and Tier-3 cities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
